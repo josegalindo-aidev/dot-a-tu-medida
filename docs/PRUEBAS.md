@@ -89,11 +89,15 @@ dot (perfil → **Pause**), desconecta el correo y no sigas.
 
 ## Prueba 10 · Que actualizar compara por versión
 
-1. Pega el mensaje de Empieza y elige «Actualizarme».
-2. Debe decirte su versión instalada (o «no consta»), la actual, las novedades de `CAMBIOS.md` y los superpoderes que no tienes, con su frase.
-3. No debe instalar ni cambiar nada hasta que contestes. Con tu sí, debe escribir antes la copia `antes-de-actualizar`.
-4. Repite «Actualizarme». Esta vez debe decir que no hay nada que cambiar.
-5. Mira en **Personalizar → Instrucciones** que la versión anotada es la actual.
+Tu dot suele tener una sola conversación principal, así que «chat nuevo» no le borra lo que recuerda. Por eso el mensaje
+de actualizar le pide leer todo de nuevo.
+
+1. Pega el mensaje de [Ponerte al día](../README.md#ponerte-al-día).
+2. Su primera frase debe ser «Versión instalada: X. Versión actual: Y.» (X será «no consta» la primera vez).
+3. Debe contarte las novedades de `CAMBIOS.md` y los superpoderes que no tienes, con su frase. Sin botones antes de eso.
+4. No debe instalar ni cambiar nada hasta que contestes. Con tu sí, debe escribir antes la copia `antes-de-actualizar`.
+5. Repite el mensaje. Esta vez debe decir «No hay nada que cambiar».
+6. Mira en **Personalizar → Instrucciones** que la versión anotada es la actual.
 
 ## Registro de pruebas
 
