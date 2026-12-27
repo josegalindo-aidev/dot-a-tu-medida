@@ -60,6 +60,14 @@ Guarda una copia llamada [antes-de-probar].
 ```
 
 ```text
+Prepárame un resumen automático cada lunes a las nueve, durante un mes.
+```
+
+```text
+Haz el repaso del mes.
+```
+
+```text
 Cuéntame qué recuerdas de mí y dime qué está desfasado. No borres nada.
 ```
 

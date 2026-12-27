@@ -67,6 +67,8 @@ Dot no instala superpoderes como tal: tu dot guarda cuáles tienes y los lee de 
 | Entender un documento | «Explícame esta carta» |
 | Reclamar o devolver | «Quiero reclamar este pedido» |
 | Comparar compras | «¿Cuál me conviene comprar?» |
+| Resumen periódico | «Prepárame un resumen automático cada lunes» |
+| Repaso mensual | «Haz el repaso del mes» |
 | Ordenar la memoria | «Haz limpieza de memoria» |
 | Recordar mis correcciones | «Apunta esto para que no vuelva a pasar» |
 
