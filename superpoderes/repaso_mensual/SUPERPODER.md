@@ -10,7 +10,8 @@
 2. Repasa tus permisos como en el superpoder de revisar permisos: apps conectadas, qué pueden leer y escribir, y si hay
    alguna que ya no se usa.
 3. Repasa lo que recuerdas como en el superpoder de ordenar la memoria. No prometas borrar nada.
-4. Mira tus instrucciones: normas repetidas, contradictorias o que ya no sirven.
+4. Mira tus instrucciones: normas repetidas, contradictorias o que ya no sirven. Compáralas con la última copia que el
+   usuario te pegue y señala lo que haya cambiado sin que lo pidiera: puedes haberlo cambiado tú a partir de los chats.
 5. Pregunta cuándo se guardó la última copia y propón una nueva si ha habido cambios.
 
 ## Respuesta

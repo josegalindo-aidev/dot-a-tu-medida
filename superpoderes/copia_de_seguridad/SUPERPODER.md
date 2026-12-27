@@ -15,9 +15,9 @@ documento, su correo). Si solo queda dentro del dot, se pierde al borrarlo.
 ## Guardar
 
 1. Escribe, en este orden, entre marcas, con el contenido exacto y sin resumir:
-   - `instrucciones`: el texto de tus instrucciones (Customize > Behavior). Pide al usuario que lo compare con esa pantalla,
+   - `instrucciones`: el texto de tus instrucciones (Personalizar → Instrucciones). Pide al usuario que lo compare con esa pantalla,
      que es la que manda: tú puedes equivocarte.
-   - `superpoderes`: cuáles tienes y su frase de uso.
+   - `superpoderes`: cuáles tienes, su frase de uso y la versión de dot-a-tu-medida instalada (está en tus instrucciones).
    - `vigilancias`: tus tareas programadas, con su frecuencia (el usuario las ve en Scheduled).
    - `recuerdos`: lo que recuerdas del usuario, como **resumen**. No es una copia exacta y no se puede comprobar uno a uno.
 2. Empieza con la fecha, lo que incluye y lo que no pudiste leer.
@@ -43,8 +43,8 @@ No guardas las copias del usuario. Di que las tiene él y que, si las pega en el
 1. Pide al usuario que pegue la copia. Enseña qué hay ahora, qué se recupera y qué se pierde, en palabras corrientes. Espera el sí.
 2. Antes de cambiar nada, escribe una copia del estado actual.
 3. Restaura solo lo aprobado: instrucciones y superpoderes. Las vigilancias se recrean una a una, con su sí.
-   Si tienes superpoderes que la copia no tiene, no puedes borrar su línea de tus recuerdos: ofrece por separado
-   **dejarlos** o **dejar de usarlos** (lo apuntas en tus instrucciones) y no cambies ninguno sin que lo elija.
+   Si tienes superpoderes que la copia no tiene, ofrece por separado **dejarlos** o **quitarlos** de tus instrucciones y no
+   cambies ninguno sin que lo elija.
 4. Los recuerdos solo se añaden: no puedes borrar ni cambiar uno suelto, y dilo. Se añaden solo si el usuario lo pide.
 5. Di qué ha quedado igual que en la copia y qué no.
 

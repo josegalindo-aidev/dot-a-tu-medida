@@ -13,7 +13,7 @@ En tu dot, toca el icono del lápiz del perfil. Tu usuario es `@tunombre-dot` y,
 
 ### Instrucciones · qué hace solo y cómo te habla
 
-Es lo que más se nota. En la app del móvil: **Customize → Behavior**. En el ordenador, pídeselo por el chat y añade
+Es lo que más se nota. En el perfil de tu dot: **Personalizar → Instrucciones**. O pídeselo por el chat y añade
 «enséñame el cambio antes de guardarlo». Escribe normas que puedas comprobar.
 
 | No sirve | Sirve |

@@ -77,7 +77,7 @@ Más frases listas para copiar en los [ejemplos](docs/EJEMPLOS.md).
 ### Correo y calendario
 
 Con correo (Gmail u Outlook) y calendario (Google Calendar u Outlook) conectados, tu dot puede sacar citas y pendientes
-de tus correos y llevar tu agenda. Tú decides si los conectas, en **Customize → Plugins**, y no envía ni cambia nada sin
+de tus correos y llevar tu agenda. Tú decides si los conectas, en **Personalizar** y **Complementos**, y no envía ni cambia nada sin
 tu sí. Sin ellos, te pide los datos.
 
 Este proyecto **no activa** el correo propio del dot, el acceso a tu ordenador, los mensajes de texto ni las contraseñas
@@ -99,14 +99,14 @@ y tú guardas**.
 - Las copias incluyen tus datos. No las envíes ni las publiques.
 - Lo que tu dot recuerda va como **resumen**, no como copia exacta, y al restaurar **solo se puede añadir**: no se borra
   ningún recuerdo. La única forma de borrarlos todos es borrar el dot, y no tiene vuelta atrás.
-- Las instrucciones sí se copian y se restauran enteras. Compáralas con **Customize → Behavior**: esa pantalla manda.
+- Las instrucciones sí se copian y se restauran enteras. Compáralas con **Personalizar → Instrucciones**: esa pantalla manda.
 - No incluyen conversaciones, apps conectadas ni lo que tu dot haya creado en Work o Codex.
 
 ## Ponerte al día
 
 El proyecto va mejorando. Si ya lo tienes instalado, pega otra vez el mensaje de [Empieza](#empieza) y elige
-«Actualizarme». Tu dot compara lo que tiene con lo que hay ahora, te cuenta las novedades y tú decides cuáles quieres.
-No toca tu ficha y antes escribe una copia.
+«Actualizarme». Tu dot compara su versión con la actual (mira los [cambios](CAMBIOS.md)), te cuenta las novedades y los superpoderes
+que aún no tienes, y tú decides cuáles quieres. No toca tu ficha y antes escribe una copia.
 
 ## Si algo falla
 
@@ -114,10 +114,11 @@ No toca tu ficha y antes escribe una copia.
 |---|---|
 | Tu dot dice que no puede abrir el enlace o que no existe | Mira que ponga `dot-a-tu-medida`, abre un chat nuevo y repite. Si no puede abrirlo, copia el texto de `DOT.md` y pégalo tú en el chat |
 | No te enseña el menú | Escribe: «Lee DOT.md y enséñame las opciones del menú» |
+| Te dice que no hay novedades y sabes que sí | Pídele que te diga qué versión tiene y cuál es la actual. Si lee una copia vieja, repite en un chat nuevo |
 | Cambió algo que no querías | Pega la copia `antes-de-instalar` y di «Vuelve a esta copia» |
 | No entiendes la propuesta | Di «Explícamelo con un ejemplo, sin nombres de archivo» |
 | Un superpoder no responde | Pregunta «¿Qué superpoderes tienes instalados?» y pídelo con su frase |
-| Tu dot hace algo que no le has pedido | Páusalo: perfil → **Pause**. Revisa **Activity**, no repitas la acción ni borres el dot, y avisa al soporte de OpenAI |
+| Tu dot hace algo que no le has pedido | Páusalo: perfil → **Pause**. Revisa **Actividad**, no repitas la acción ni borres el dot, y avisa al soporte de OpenAI |
 | No llegan los avisos de correo | No son inmediatos. Mira en **Scheduled** que la tarea sigue activa y que el correo sigue conectado |
 
 Si sigue sin ir, [cuéntalo aquí](https://github.com/josegalindo-aidev/dot-a-tu-medida/issues) (necesitas una cuenta

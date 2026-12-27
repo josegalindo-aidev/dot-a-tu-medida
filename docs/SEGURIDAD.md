@@ -11,6 +11,8 @@
   borran con él. Y desconectar una app no borra lo que ya leyó de ella.
 - **Borrar el dot no tiene vuelta atrás:** borra sus recuerdos y no se crea otro con ese contexto. Este proyecto nunca lo
   propone. La copia que guardes tú es lo único que sobrevive.
+- **Tu dot puede cambiar sus propias instrucciones** a partir de tus chats, según la pantalla de Instrucciones. Compáralas
+  con tus copias de vez en cuando; el repaso mensual lo hace.
 - **Los recuerdos no se editan:** no puedes ver, corregir ni borrar uno solo. Cuenta solo lo necesario.
 
 Los menús de OpenAI cambian: si no lo encuentras ahí, pregúntale a tu dot dónde está.
@@ -58,6 +60,7 @@ Estas funciones existen en Dot, pero **este proyecto no las activa ni las usa**.
 - **Correo propio del dot.** Es una dirección nueva desde la que escribe a otras personas. Con ella, los correos pueden
   salir de tu dot, y los correos que reciba pueden contener instrucciones ajenas.
 - **Acceso a tu ordenador.** Deja que lea tus archivos y ejecute órdenes mientras tengas ChatGPT abierto.
+- **Cartera (Wallet).** Es la parte de pagos del perfil. Con ella, un dot podría pagar. Si la ves, no la rellenes sin leer antes la ayuda de OpenAI.
 - **Mensajes de texto.** Pasan por un tercero y no van cifrados de extremo a extremo.
 - **Contraseñas guardadas.** Para iniciar sesión por ti en webs.
 - **Reuniones, Slack, WhatsApp.** Cada uno tiene sus propias reglas y permisos.
