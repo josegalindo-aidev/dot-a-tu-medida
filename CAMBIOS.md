@@ -2,6 +2,10 @@
 
 Lo que ha cambiado en cada versión, en palabras corrientes. La versión actual está en `VERSION` y al principio de `PAQUETE.md`.
 
+## 1.2.2 · 2026-12-27
+
+- Actualizar se detiene si `VERSION`, `PAQUETE.md` y `CAMBIOS.md` no dicen la misma versión, en vez de proponer cambios con una lectura a medias.
+
 ## 1.2.1 · 2026-12-27
 
 - Actualizar es ahora un superpoder propio, con su mensaje en el README. Empieza siempre diciendo la versión instalada y la

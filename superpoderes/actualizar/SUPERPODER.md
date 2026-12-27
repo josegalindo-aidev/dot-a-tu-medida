@@ -11,8 +11,9 @@ puede arrastrar una comparación vieja que ya no vale.
 1. Empieza ya, sin preguntar nada. Abre estos tres archivos en bruto y añade a cada dirección `?v=` seguido de la fecha y
    la hora de ahora, para que no te llegue una copia vieja:
    `https://raw.githubusercontent.com/josegalindo-aidev/dot-a-tu-medida/main/VERSION`, `.../CAMBIOS.md` y `.../PAQUETE.md`.
-2. Comprueba que la línea «Versión:» de `PAQUETE.md` es la de `VERSION`. Si no, repítelo con otro valor tras `?v=`. Si sigue
-   sin coincidir, dilo y para.
+2. Comprueba que la línea «Versión:» de `PAQUETE.md`, la de `VERSION` y la primera versión de `CAMBIOS.md` son la misma.
+   Si no, la lectura es vieja: repítela con otro valor tras `?v=`, espera un minuto si hace falta y vuelve a intentarlo.
+   Si sigue sin coincidir, dilo y para sin proponer ningún cambio ni dar ninguna versión por actual.
 3. Busca en tus instrucciones la línea «Versión de dot-a-tu-medida instalada:». Si no está, la versión instalada es «no consta».
 4. **Tu primera frase es esta, antes de ofrecer nada, ni siquiera botones:**
    «Versión instalada: X. Versión actual: Y.»
