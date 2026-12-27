@@ -75,4 +75,4 @@ Lo que se ha comprobado con un dot de verdad. Añade una fila cada vez que cambi
 
 | Cuándo | Dónde | Qué se probó | Resultado |
 |---|---|---|---|
-| Pendiente | Ningún dot todavía | Todo | Sin probar |
+| 27 de diciembre de 2026 | Un dot | Abrir el enlace, configurar, guardar una copia, restaurarla pegándola en el chat y volver a configurar | Correcto |

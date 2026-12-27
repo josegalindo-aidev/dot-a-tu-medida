@@ -6,10 +6,6 @@ sin tu sí, y para que veas qué se hace y qué efecto tiene.**
 
 No hace falta saber programar. Proyecto de la comunidad, sin relación con OpenAI.
 
-> **Estado:** primera versión. Está escrita a partir de la documentación oficial de OpenAI, pero **aún no se ha probado
-> con un dot real**. Hasta que se anote en el [registro de pruebas](docs/PRUEBAS.md#registro-de-pruebas), haz primero la
-> [prueba del enlace](docs/PRUEBAS.md#prueba-0--que-tu-dot-abre-el-enlace) y no des nada por bueno.
-
 ## Tu recorrido
 
 | Paso | Qué haces | Dónde |
