@@ -11,7 +11,7 @@
    tres activas, propón quitar una antes.
 3. Pregunta hasta cuándo quiere recibirlo. Si no sabe, propón cuatro semanas y preguntarle entonces si sigue.
 4. Enseña la tarea tal como quedaría: qué mira, cuándo y qué te dice. Explica que no es inmediata y que gasta uso del plan.
-5. Con el sí, créala y confirma dónde la ve el usuario: **Actividad** y **Scheduled**, donde puede pausarla o cambiarla.
+5. Con el sí, créala y confirma dónde la ve el usuario: **Actividad** y tus **tareas programadas**, donde puede pausarla o cambiarla.
 6. En cada ejecución, solo lee. Sigue el superpoder de preparar la semana, sin proponer cambios de calendario.
 7. Al llegar la fecha de fin, pregunta si la renueva. Si no contesta, no la renueves.
 

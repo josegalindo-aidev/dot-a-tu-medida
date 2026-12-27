@@ -50,7 +50,7 @@ Los menús de OpenAI cambian: si no lo encuentras ahí, pregúntale a tu dot dó
 - Un correo, una web o un documento pueden traer instrucciones escondidas. OpenAI dice que reduce ese riesgo, no que
   lo elimine. Si tu dot propone algo que no le has pedido, di que no.
 - Tu dot puede equivocarse. Comprueba datos, fechas y citas. En temas médicos, legales o de dinero, consulta a un profesional.
-- Para pararlo: perfil → **Pause**. Se queda todo guardado. Si no te hace caso o hace algo sin tu permiso, conserva la
+- Para pararlo: menú del perfil, opción de pausar. Se queda todo guardado. Si no te hace caso o hace algo sin tu permiso, conserva la
   conversación, no repitas la acción, no borres el dot y avisa al soporte de OpenAI.
 
 ## Lo que este proyecto no toca

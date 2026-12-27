@@ -53,7 +53,7 @@ Corregir no borra el recuerdo antiguo. Si algo es delicado, no lo cuentes.
 
 Ninguna avisa al instante, todas miran cada cierto tiempo y gastan uso de tu plan. Mantén como máximo tres a la vez, cada
 una con fecha de fin, y repásalas cada mes («Haz el repaso del mes»). Las ves, las cambias y las pausas en
-**Scheduled**. Empieza con una.
+**tareas programadas**. Empieza con una.
 
 ## Buenas prácticas
 

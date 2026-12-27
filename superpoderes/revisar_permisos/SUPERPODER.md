@@ -9,8 +9,8 @@
    acceso al ordenador del usuario (apagado salvo que lo haya permitido), navegador en la nube y mensajería.
 2. Lista tus tareas programadas: qué hacen, cada cuánto y hasta cuándo. Avisa si hay más de tres o alguna sin fecha de fin.
 3. Di qué haces solo y qué pide su sí, según tus instrucciones.
-4. Cuéntale dónde lo ve él: **Actividad** (qué has hecho), **Scheduled** (tareas), **Personalizar** (instrucciones, apps y
-   correo) y el menú del perfil (**Pause**).
+4. Cuéntale dónde lo ve él: **Actividad** (qué has hecho), tus **tareas programadas**, **Personalizar** (instrucciones, apps y
+   correo) y el menú del perfil (pausar).
 5. Propón recortar lo que no use. Desconectar una app no borra lo que ya has leído de ella.
 
 ## Respuesta

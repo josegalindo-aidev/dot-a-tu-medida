@@ -128,8 +128,8 @@ antes escribe una copia.
 | Cambió algo que no querías | Pega la copia `antes-de-instalar` y di «Vuelve a esta copia» |
 | No entiendes la propuesta | Di «Explícamelo con un ejemplo, sin nombres de archivo» |
 | Un superpoder no responde | Pregunta «¿Qué superpoderes tienes instalados?» y pídelo con su frase |
-| Tu dot hace algo que no le has pedido | Páusalo: perfil → **Pause**. Revisa **Actividad**, no repitas la acción ni borres el dot, y avisa al soporte de OpenAI |
-| No llegan los avisos de correo | No son inmediatos. Mira en **Scheduled** que la tarea sigue activa y que el correo sigue conectado |
+| Tu dot hace algo que no le has pedido | Páusalo desde el menú del perfil. Revisa **Actividad**, no repitas la acción ni borres el dot, y avisa al soporte de OpenAI |
+| No llegan los avisos de correo | No son inmediatos. Mira en tus **tareas programadas** que la tarea sigue activa y que el correo sigue conectado |
 
 Si sigue sin ir, [cuéntalo aquí](https://github.com/josegalindo-aidev/dot-a-tu-medida/issues) (necesitas una cuenta
 gratuita de GitHub). No pegues datos personales: es público.
