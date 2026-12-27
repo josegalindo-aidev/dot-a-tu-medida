@@ -40,11 +40,12 @@ revisas su trabajo.
 ## Lo que no se ha podido confirmar
 
 OpenAI no lo explica o las fuentes se contradicen. El proyecto no da por hecho nada de esta lista, y se comprueba en las
-[pruebas](PRUEBAS.md):
+[pruebas](PRUEBAS.md). Que un dot abre el enlace de GitHub sí se ha comprobado en un dot real.
 
-- Si tu dot puede abrir y leer un repositorio de GitHub. Su navegador en la nube lee páginas web, pero la ayuda no lo
-  dice expresamente.
-- Si puede leer sus propias instrucciones palabra por palabra (las copias piden compararlas con la pantalla).
+Sigue sin confirmarse:
+
+- Si puede leer sus propias instrucciones palabra por palabra (las copias piden compararlas con la pantalla). En la
+  prueba real, guardar y restaurar una copia funcionó.
 - Si guarda archivos propios entre sesiones y dónde los ves.
 - El límite de longitud de las instrucciones.
 - Qué planes tienen dot en tu región. La prensa y la ayuda de OpenAI no coinciden; manda la ayuda de OpenAI.
