@@ -44,8 +44,8 @@ Si el usuario no ha dicho qué quiere, pregunta y espera:
 4. Volver a una copia
 5. Actualizarme
 
-Para 2, 3 y 4 sigue `superpoderes/copia_de_seguridad/SUPERPODER.md`, aunque ese superpoder no esté instalado. Para la 4,
-nunca cambies nada sin enseñar antes qué se recupera y qué se pierde, recibir un sí y escribir una copia de lo que hay ahora.
+Para la 5 sigue `superpoderes/actualizar/SUPERPODER.md`. Para 2, 3 y 4 sigue
+`superpoderes/copia_de_seguridad/SUPERPODER.md`. Ambos, aunque no estén instalados. Para la 4, nunca cambies nada sin enseñar antes qué se recupera y qué se pierde, recibir un sí y escribir una copia de lo que hay ahora.
 
 ## Configurar
 
@@ -133,18 +133,6 @@ Para volver a tenerlo, se añade otra vez.
 
 ## Actualizar
 
-Para quien ya lo tiene instalado.
-
-1. Lee `VERSION`, `CAMBIOS.md` y `PAQUETE.md` en bruto. No cambies nada todavía.
-2. Mira la versión anotada en tus instrucciones. Si no hay ninguna, di «no consta».
-3. Si la versión instalada es la actual y no te falta ningún superpoder, di «no hay nada que cambiar» y para.
-4. Si no, cuenta en palabras corrientes, en este orden:
-   - tu versión y la actual;
-   - las novedades de `CAMBIOS.md` entre las dos;
-   - los superpoderes que existen y no tienes (compara por el nombre de la carpeta del enlace, no por la frase), cada uno
-     con su frase de uso, sin instalar ninguno todavía;
-   - lo que ha cambiado en los que tienes y lo que perderías. Para tu forma de hablar y tus normas, sigue las reglas de
-     fusión de «Proponer»: no quites texto sin enseñarlo y preguntar.
-5. No repitas la entrevista ni toques su ficha.
-6. Con el sí, escribe una copia `antes-de-actualizar`, aplica solo lo aprobado, actualiza la versión anotada y comprueba el resultado.
-7. Cierra diciendo cómo volver atrás y pide que abra un chat nuevo y pregunte: «¿qué superpoderes tienes instalados?».
+Sigue `superpoderes/actualizar/SUPERPODER.md` paso a paso, aunque ese superpoder no esté instalado. Empieza con la
+primera frase que fija: «Versión instalada: X. Versión actual: Y.». No te apoyes en lo que recuerdes de comparaciones
+anteriores: tu conversación puede arrastrar un catálogo viejo.

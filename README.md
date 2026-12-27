@@ -69,6 +69,7 @@ Dot no instala superpoderes como tal: tu dot guarda cuáles tienes y los lee de 
 | Comparar compras | «¿Cuál me conviene comprar?» |
 | Resumen periódico | «Prepárame un resumen automático cada lunes» |
 | Repaso mensual | «Haz el repaso del mes» |
+| Actualizar | «Actualízame» |
 | Ordenar la memoria | «Haz limpieza de memoria» |
 | Recordar mis correcciones | «Apunta esto para que no vuelva a pasar» |
 
@@ -104,9 +105,18 @@ y tú guardas**.
 
 ## Ponerte al día
 
-El proyecto va mejorando. Si ya lo tienes instalado, pega otra vez el mensaje de [Empieza](#empieza) y elige
-«Actualizarme». Tu dot compara su versión con la actual (mira los [cambios](CAMBIOS.md)), te cuenta las novedades y los superpoderes
-que aún no tienes, y tú decides cuáles quieres. No toca tu ficha y antes escribe una copia.
+El proyecto va mejorando: mira los [cambios](CAMBIOS.md). Si ya lo tienes instalado, pega este mensaje en el chat de tu dot:
+
+```text
+Lee y sigue paso a paso
+https://raw.githubusercontent.com/josegalindo-aidev/dot-a-tu-medida/main/superpoderes/actualizar/SUPERPODER.md
+Empieza diciéndome qué versión tengo y cuál es la actual.
+No cambies nada hasta que yo te diga que sí.
+```
+
+Tu dot debe empezar con «Versión instalada: X. Versión actual: Y.», contarte las novedades y los superpoderes que aún no
+tienes, y esperar tu sí. Si no empieza así, no sigas: dile «Ignora lo que recuerdes y vuelve a leer». No toca tu ficha y
+antes escribe una copia.
 
 ## Si algo falla
 
@@ -114,7 +124,7 @@ que aún no tienes, y tú decides cuáles quieres. No toca tu ficha y antes escr
 |---|---|
 | Tu dot dice que no puede abrir el enlace o que no existe | Mira que ponga `dot-a-tu-medida`, abre un chat nuevo y repite. Si no puede abrirlo, copia el texto de `DOT.md` y pégalo tú en el chat |
 | No te enseña el menú | Escribe: «Lee DOT.md y enséñame las opciones del menú» |
-| Te dice que no hay novedades y sabes que sí | Pídele que te diga qué versión tiene y cuál es la actual. Si lee una copia vieja, repite en un chat nuevo |
+| Te dice que no hay novedades y sabes que sí | Pega el mensaje de «Ponerte al día». Si sigue sin decir la versión, pídele «Ignora lo que recuerdes y vuelve a leer» |
 | Cambió algo que no querías | Pega la copia `antes-de-instalar` y di «Vuelve a esta copia» |
 | No entiendes la propuesta | Di «Explícamelo con un ejemplo, sin nombres de archivo» |
 | Un superpoder no responde | Pregunta «¿Qué superpoderes tienes instalados?» y pídelo con su frase |
