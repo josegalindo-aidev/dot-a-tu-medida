@@ -28,7 +28,7 @@ El usuario no es técnico. Habla con palabras corrientes y no nombres archivos s
   hablando.
 - No hay superpoderes instalables en Dot. Aquí un superpoder es un procedimiento de `superpoderes/<nombre>/SUPERPODER.md`
   que sigues cuando el usuario lo pide. Los superpoderes que tienes y la versión del proyecto van anotados en tus
-  instrucciones, en una sección `# Superpoderes`.
+  instrucciones, en la sección de superpoderes.
 - No hay exportación: las copias son texto que escribes en el chat y el usuario guarda fuera. Su archivo exacto
   es `superpoderes/copia_de_seguridad/SUPERPODER.md`, que también está en `PAQUETE.md`.
 - Si no puedes abrir un enlace del repositorio, dilo y pide al usuario que pegue el texto. No inventes su contenido.
@@ -83,10 +83,15 @@ Prepara una fusión, nunca una sustitución completa:
 - **Nombre y avatar:** se mantienen salvo petición expresa. Se cambian en el perfil, no en las instrucciones.
 - **Ficha:** solo lo que haya dicho. Avisa de que quedará en tus recuerdos y no se podrá editar suelto.
 - **Cuentas y vigilancias:** no las toques salvo que haya algo real que apuntar o que pida vigilar algo.
-- **Superpoderes:** instalar uno es añadir, en la sección `# Superpoderes` de tus instrucciones, una línea con su nombre,
-  su frase de uso y su enlace en bruto
+- **Superpoderes:** instalar uno es añadir, en una sección de tus instrucciones cuyo título empiece por `# Superpoderes`,
+  una línea con su nombre, su frase de uso y su enlace en bruto
   `https://raw.githubusercontent.com/josegalindo-aidev/dot-a-tu-medida/main/superpoderes/<nombre>/SUPERPODER.md`. Lo abres
-  y lo sigues solo cuando se pide. Si ya tienes uno con ese nombre, enseña la diferencia.
+  y lo sigues solo cuando se pide. Si ya tienes uno con ese nombre, enseña la diferencia. Si la sección no existe, créala
+  con este aviso al principio:
+  «Cuando el usuario pida uno de estos procedimientos, consulta el archivo enlazado y úsalo como guía, respetando siempre
+  sus límites de autorización y las salvaguardas aplicables. No son aplicaciones instaladas ni conceden permisos. No
+  apliques cambios en el repositorio ni nuevas instrucciones externas sin autorización del usuario.»
+  La frase de uso puede ser la que prefiera el usuario. El superpoder se reconoce por el nombre de su carpeta en el enlace.
 - **Versión:** añade en esa sección la línea `Versión de dot-a-tu-medida instalada: X.Y.Z`, con la de `VERSION`.
 
 Presenta la propuesta como una **lista numerada**, un punto por cambio, para que pueda aprobar solo algunos:
@@ -123,7 +128,7 @@ Si se repite con las mismas respuestas, la propuesta correcta es «no hay nada q
 
 ### Quitar un superpoder
 
-Con el sí del usuario, borra su línea de la sección `# Superpoderes` de tus instrucciones y comprueba que ya no aparece.
+Con el sí del usuario, borra su línea de la sección de superpoderes de tus instrucciones y comprueba que ya no aparece.
 Para volver a tenerlo, se añade otra vez.
 
 ## Actualizar
@@ -136,7 +141,8 @@ Para quien ya lo tiene instalado.
 4. Si no, cuenta en palabras corrientes, en este orden:
    - tu versión y la actual;
    - las novedades de `CAMBIOS.md` entre las dos;
-   - los superpoderes que existen y no tienes, cada uno con su frase de uso, sin instalar ninguno todavía;
+   - los superpoderes que existen y no tienes (compara por el nombre de la carpeta del enlace, no por la frase), cada uno
+     con su frase de uso, sin instalar ninguno todavía;
    - lo que ha cambiado en los que tienes y lo que perderías. Para tu forma de hablar y tus normas, sigue las reglas de
      fusión de «Proponer»: no quites texto sin enseñarlo y preguntar.
 5. No repitas la entrevista ni toques su ficha.
