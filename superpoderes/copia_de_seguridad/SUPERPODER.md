@@ -18,7 +18,7 @@ documento, su correo). Si solo queda dentro del dot, se pierde al borrarlo.
    - `instrucciones`: el texto de tus instrucciones (Personalizar → Instrucciones). Pide al usuario que lo compare con esa pantalla,
      que es la que manda: tú puedes equivocarte.
    - `superpoderes`: cuáles tienes, su frase de uso y la versión de dot-a-tu-medida instalada (está en tus instrucciones).
-   - `vigilancias`: tus tareas programadas, con su frecuencia (el usuario las ve en Scheduled).
+   - `vigilancias`: tus tareas programadas, con su frecuencia (el usuario las ve en sus tareas programadas).
    - `recuerdos`: lo que recuerdas del usuario, como **resumen**. No es una copia exacta y no se puede comprobar uno a uno.
 2. Empieza con la fecha, lo que incluye y lo que no pudiste leer.
 3. Formato de las marcas:

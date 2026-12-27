@@ -11,7 +11,7 @@
 3. Mira en las tareas programadas si ya existe ese aviso. Si ya hay tres activas, propón quitar una antes. Pregunta
    hasta cuándo lo quiere y, al llegar, pregunta si sigue.
 4. Enseña la tarea que vas a crear y explica que no es inmediata: se revisa cada cierto tiempo y gasta uso del plan.
-5. Con el sí, créala y confirma dónde la ve el usuario: **Actividad** y **Scheduled**, donde puede pausarla o cambiarla.
+5. Con el sí, créala y confirma dónde la ve el usuario: **Actividad** y tus **tareas programadas**, donde puede pausarla o cambiarla.
 6. Al avisar, di quién escribe, de qué va y si pide respuesta o tiene plazo. Si no hay novedad, silencio.
 
 ## Respuesta

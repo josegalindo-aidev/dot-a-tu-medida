@@ -24,11 +24,27 @@ actualizarlas a partir de tus chats. Por eso conviene compararlas con las copias
 | Instrucciones | Qué hace solo y cuándo te pregunta | **Personalizar → Instrucciones** (hasta 35.000 caracteres), o díselo en el chat | Las rellena con tu tono y tus normas, con tu sí |
 | Memoria | Lo que recuerda de ti | **No se puede ver, editar ni borrar uno a uno.** Solo preguntándole | Guarda lo mínimo, avisando |
 | Apps (plugins) | Tu correo, calendario, Slack... | **Personalizar** y **Complementos** | Te ofrece correo y calendario, sin conectar nada solo |
-| Tareas programadas | Lo que vigila o repite | **Actividad** y **Scheduled** | Solo las que pidas, enseñándotelas antes |
-| Ordenador en la nube | Su espacio de trabajo | Perfil, **Computers** y **Dispositivos** | Nada |
+| Tareas programadas | Lo que vigila o repite | **Actividad** y tus **tareas programadas** | Solo las que pidas, enseñándotelas antes |
+| Ordenador en la nube y tus dispositivos | Su espacio de trabajo y los ordenadores que le conectas | Perfil, **Dispositivos** | Nada |
 | Permisos y aprobaciones | Qué necesita tu sí | Instrucciones y la propia app | Las usa, no las toca |
-| Pausa | Pararlo | Menú del perfil → **Pause** | Te dice dónde está |
-| Borrar | Eliminar el dot y sus recuerdos | Menú del perfil → **Delete** | **Nunca lo propone.** No se puede deshacer |
+| Pausa | Pararlo | Menú del perfil, opción de pausar | Te dice dónde está |
+| Borrar | Eliminar el dot y sus recuerdos | Menú del perfil, opción de eliminar | **Nunca lo propone.** No se puede deshacer |
+
+## Nombres en pantalla
+
+Los textos de este proyecto usan estos nombres. Si algo no coincide con tu pantalla, fíate de tu pantalla y avísanos.
+
+| Lo que buscas | Cómo se llama | Estado |
+|---|---|---|
+| Instrucciones del dot | **Personalizar → Instrucciones** | Visto el 27/12/2026 |
+| Qué ha hecho | **Actividad** (pestaña del perfil) | Visto |
+| Archivos del dot | **Archivos** (pestaña del perfil) | Visto; contenido sin comprobar |
+| Apps | **Complementos** (barra lateral) y **Personalizar** (correo, calendario, Slack) | Visto |
+| Ordenadores | **Dispositivos** (en Personalizar) | Visto; falta comprobar que sea el acceso al ordenador |
+| Cartera | **Wallet** (en Personalizar) | Visto |
+| Tareas programadas | tus **tareas programadas**, donde se ve la tarea y se puede eliminar | Visto; el nombre exacto del menú, sin comprobar |
+| Pausar el dot | Menú del perfil, opción de pausar | Sin verificar |
+| Eliminar el dot | Menú del perfil, opción de eliminar | Sin verificar |
 
 ## Lo que no existe en Dot y cómo se suple
 
@@ -37,7 +53,7 @@ actualizarlas a partir de tus chats. Por eso conviene compararlas con las copias
 | Archivos de personalidad que puedes editar | No hay: solo las instrucciones | `config/` son plantillas que se vuelcan en las instrucciones |
 | Skills instalables | No están documentadas para uso general (la ayuda solo cita «local skills» si conectas tu ordenador) | `superpoderes/`: tu dot anota cuáles tienes en sus instrucciones y los lee de GitHub al pedirlos |
 | Carpeta de copias | No hay exportación | Tu dot escribe la copia; **tú la guardas fuera** |
-| Lista de rondas editable | Las tareas programadas, en **Scheduled** | `VIGILANCIAS.md` como plantilla |
+| Lista de rondas editable | Las tareas programadas, en tus **tareas programadas** | `VIGILANCIAS.md` como plantilla |
 | Borrar un recuerdo | Solo borrando todo el dot | «Ordenar la memoria» corrige hablando y avisa de lo que no se puede quitar. Los superpoderes no van en la memoria, así que sí se pueden quitar |
 
 ## Lo que no se ha podido confirmar

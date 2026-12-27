@@ -1,6 +1,6 @@
 # Paquete completo
 
-Versión: 1.2.2
+Versión: 1.2.3
 
 Copia en un solo archivo de `config/` y `superpoderes/`, para que Dot lo lea de una vez. Lo que va entre marcas `<<<` y `>>>` es el contenido exacto de cada archivo.
 
@@ -123,7 +123,7 @@ Si cambias este texto, avisa y di qué has cambiado.
 # Vigilancias
 
 Solo si el usuario lo pide: un aviso por línea, con su condición. Cada una es una tarea programada que el usuario ve y
-puede pausar en **Actividad** y en **Scheduled** de ChatGPT.
+puede pausar en **Actividad** y en las **tareas programadas** de ChatGPT.
 
 [Aviso: qué se mira, cada cuánto y cuándo hay que avisar. Sin novedad, silencio]
 ~~~~
@@ -185,7 +185,7 @@ No instales nada que el usuario no haya aprobado ni toques su ficha.
 3. Mira en las tareas programadas si ya existe ese aviso. Si ya hay tres activas, propón quitar una antes. Pregunta
    hasta cuándo lo quiere y, al llegar, pregunta si sigue.
 4. Enseña la tarea que vas a crear y explica que no es inmediata: se revisa cada cierto tiempo y gasta uso del plan.
-5. Con el sí, créala y confirma dónde la ve el usuario: **Actividad** y **Scheduled**, donde puede pausarla o cambiarla.
+5. Con el sí, créala y confirma dónde la ve el usuario: **Actividad** y tus **tareas programadas**, donde puede pausarla o cambiarla.
 6. Al avisar, di quién escribe, de qué va y si pide respuesta o tiene plazo. Si no hay novedad, silencio.
 
 ## Respuesta
@@ -247,7 +247,7 @@ documento, su correo). Si solo queda dentro del dot, se pierde al borrarlo.
    - `instrucciones`: el texto de tus instrucciones (Personalizar → Instrucciones). Pide al usuario que lo compare con esa pantalla,
      que es la que manda: tú puedes equivocarte.
    - `superpoderes`: cuáles tienes, su frase de uso y la versión de dot-a-tu-medida instalada (está en tus instrucciones).
-   - `vigilancias`: tus tareas programadas, con su frecuencia (el usuario las ve en Scheduled).
+   - `vigilancias`: tus tareas programadas, con su frecuencia (el usuario las ve en sus tareas programadas).
    - `recuerdos`: lo que recuerdas del usuario, como **resumen**. No es una copia exacta y no se puede comprobar uno a uno.
 2. Empieza con la fecha, lo que incluye y lo que no pudiste leer.
 3. Formato de las marcas:
@@ -491,7 +491,7 @@ No cambies permisos, no borres tareas ni instrucciones sin su sí.
    tres activas, propón quitar una antes.
 3. Pregunta hasta cuándo quiere recibirlo. Si no sabe, propón cuatro semanas y preguntarle entonces si sigue.
 4. Enseña la tarea tal como quedaría: qué mira, cuándo y qué te dice. Explica que no es inmediata y que gasta uso del plan.
-5. Con el sí, créala y confirma dónde la ve el usuario: **Actividad** y **Scheduled**, donde puede pausarla o cambiarla.
+5. Con el sí, créala y confirma dónde la ve el usuario: **Actividad** y tus **tareas programadas**, donde puede pausarla o cambiarla.
 6. En cada ejecución, solo lee. Sigue el superpoder de preparar la semana, sin proponer cambios de calendario.
 7. Al llegar la fecha de fin, pregunta si la renueva. Si no contesta, no la renueves.
 
@@ -540,8 +540,8 @@ destinatario. Si el texto cambia, enséñalo otra vez.
    acceso al ordenador del usuario (apagado salvo que lo haya permitido), navegador en la nube y mensajería.
 2. Lista tus tareas programadas: qué hacen, cada cuánto y hasta cuándo. Avisa si hay más de tres o alguna sin fecha de fin.
 3. Di qué haces solo y qué pide su sí, según tus instrucciones.
-4. Cuéntale dónde lo ve él: **Actividad** (qué has hecho), **Scheduled** (tareas), **Personalizar** (instrucciones, apps y
-   correo) y el menú del perfil (**Pause**).
+4. Cuéntale dónde lo ve él: **Actividad** (qué has hecho), tus **tareas programadas**, **Personalizar** (instrucciones, apps y
+   correo) y el menú del perfil (pausar).
 5. Propón recortar lo que no use. Desconectar una app no borra lo que ya has leído de ella.
 
 ## Respuesta

@@ -2,6 +2,12 @@
 
 Lo que ha cambiado en cada versión, en palabras corrientes. La versión actual está en `VERSION` y al principio de `PAQUETE.md`.
 
+## 1.2.3 · 2026-12-27
+
+- Los textos usan los nombres de pantalla vistos en español (tareas programadas, en vez de «Scheduled») y dejan de citar
+  etiquetas en inglés sin verificar para pausar y eliminar el dot.
+- Nueva tabla de nombres en pantalla en `docs/COMO_FUNCIONA.md`, con lo verificado y lo que no.
+
 ## 1.2.2 · 2026-12-27
 
 - Actualizar se detiene si `VERSION`, `PAQUETE.md` y `CAMBIOS.md` no dicen la misma versión, en vez de proponer cambios con una lectura a medias.
