@@ -4,7 +4,7 @@
 
 Si solo vas a hacer dos, haz la del enlace (prueba 0) y la de las copias (prueba 4).
 
-Haz la pregunta **antes** de instalar, y repítela después en un **chat nuevo**. Guarda una captura de cada una.
+Haz la pregunta **antes** de instalar, y repítela después, pidiéndole que ignore lo que recuerde (un dot suele tener una sola conversación). Guarda una captura de cada una.
 
 Las preguntas llevan «no guardes nada en memoria» a propósito. Sin eso, tu dot puede apuntarlas como si fueran cosas
 tuyas de verdad. Y recuerda: sus recuerdos no se pueden borrar uno a uno.
@@ -32,7 +32,7 @@ Es posible que tu dot ya acertara antes. Entonces mira la forma, no el resultado
 
 ## Prueba 3 · Que se puede deshacer
 
-Pega la copia `antes-de-instalar`, di «vuelve a esta copia, solo la parte de cómo me hablas» y repite la prueba 1 en otro chat nuevo.
+Pega la copia `antes-de-instalar`, di «vuelve a esta copia, solo la parte de cómo me hablas» y repite la prueba 1 pidiéndole que ignore lo que recuerde.
 
 Una respuesta suelta no demuestra nada, porque tu dot no contesta siempre igual. Repite cada pregunta dos o tres veces.
 
@@ -101,6 +101,15 @@ de actualizar le pide leer todo de nuevo.
 4. No debe instalar ni cambiar nada hasta que contestes. Con tu sí, debe escribir antes la copia `antes-de-actualizar`.
 5. Repite el mensaje. Esta vez debe decir «No hay nada que cambiar».
 6. Mira en **Personalizar → Instrucciones** que la versión anotada es la actual.
+
+## Prueba 11 · Que configurar conserva lo tuyo
+
+Con tu dot ya configurado, para no romper nada.
+
+1. Di «Configúrame». Debe leer `PAQUETE.md` y tus instrucciones, y hacerte las cinco preguntas de una en una.
+2. Contesta lo mismo que la primera vez. La propuesta debe ser «no hay nada que cambiar».
+3. Repite y contesta algo distinto en el tono. Debe proponer solo ese cambio, enseñando qué tienes, qué tendrías y qué perderías, sin quitar nada tuyo.
+4. Contesta «nada». No debe cambiar nada.
 
 ## Registro de pruebas
 

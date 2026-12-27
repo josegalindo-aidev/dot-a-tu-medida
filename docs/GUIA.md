@@ -60,7 +60,7 @@ una con fecha de fin, y repásalas cada mes («Haz el repaso del mes»). Las ves
 1. **Un cambio cada vez.** Si cambias diez cosas, no sabrás cuál ha funcionado.
 2. **Corto.** Las instrucciones se leen en cada conversación. Lo que no uses, fuera.
 3. **Cada cosa en su sitio.** Tono y normas en las instrucciones, datos tuyos en la memoria.
-4. **Prueba en un chat nuevo.**
+4. **Prueba sin pistas.** Tu dot suele tener una sola conversación: pídele «ignora lo que recuerdes» y repite la pregunta.
 5. **Corrige y que lo apunte.** «Apunta esto para que no vuelva a pasar» vale más que repetirlo cada semana.
 6. **Nada de contraseñas.** Nunca, en ningún sitio.
 7. **Repasa una vez al mes:** di «Haz limpieza de memoria».
