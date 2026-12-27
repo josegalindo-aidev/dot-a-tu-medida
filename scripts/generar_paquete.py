@@ -8,8 +8,10 @@ import sys
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
+VERSION = (RAIZ / "VERSION").read_text(encoding="utf-8").strip()
 CABECERA = (
     "# Paquete completo\n\n"
+    f"Versión: {VERSION}\n\n"
     "Copia en un solo archivo de `config/` y `superpoderes/`, para que Dot lo lea de una vez. "
     "Lo que va entre marcas `<<<` y `>>>` es el contenido exacto de cada archivo.\n"
 )

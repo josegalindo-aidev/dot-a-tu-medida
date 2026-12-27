@@ -4,6 +4,7 @@
 Uso:  python3 scripts/comprobar.py
 
 Revisa, sin cambiar nada:
+  - que VERSION coincide con CAMBIOS.md;
   - que PAQUETE.md está al día con config/ y superpoderes/;
   - que cada superpoder tiene su carpeta y la cabecera común en SUPERPODER.md;
   - que la frase «Se pide así» de cada superpoder aparece en el README;
@@ -75,6 +76,15 @@ def comprobar_restos(fallos):
                 fallos.append(f"{fichero.relative_to(RAIZ).as_posix()}:{n}: queda algo de Muse: {linea.strip()[:60]}")
 
 
+def comprobar_version(fallos):
+    version = leer(RAIZ / "VERSION").strip()
+    if not re.fullmatch(r"\d+\.\d+\.\d+", version):
+        fallos.append(f"VERSION: «{version}» no tiene el formato 1.2.3")
+    primera = re.search(r"^## (\d+\.\d+\.\d+)", leer(RAIZ / "CAMBIOS.md"), re.M)
+    if not primera or primera.group(1) != version:
+        fallos.append("CAMBIOS.md: la primera versión no coincide con VERSION")
+
+
 def comprobar_peligros(fallos):
     ficheros = [RAIZ / "DOT.md", RAIZ / "PAQUETE.md"]
     ficheros += sorted((RAIZ / "config").glob("*.md")) + sorted((RAIZ / "superpoderes").rglob("*.*"))
@@ -114,6 +124,7 @@ if __name__ == "__main__":
     comprobar_paquete(fallos)
     comprobar_superpoderes(fallos)
     comprobar_restos(fallos)
+    comprobar_version(fallos)
     comprobar_peligros(fallos)
     comprobar_enlaces(fallos)
     if fallos:

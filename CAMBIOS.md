@@ -1,0 +1,28 @@
+# Cambios
+
+Lo que ha cambiado en cada versión, en palabras corrientes. La versión actual está en `VERSION` y al principio de `PAQUETE.md`.
+
+## 1.2.0 · 2026-12-27
+
+- Las actualizaciones se comprueban por versión: tu dot anota la versión que tiene en sus instrucciones y te dice qué hay
+  nuevo y qué superpoderes aún no tienes.
+- Los superpoderes se anotan en una sección de las instrucciones, no en la memoria. Así se ven, se copian y se pueden quitar de verdad.
+- El dot puede cambiar sus propias instrucciones según tus chats. Ahora debe proponerlo y esperar tu sí, y el repaso
+  mensual revisa si han cambiado sin que lo pidieras.
+- Los textos usan los nombres de la pantalla en español (Personalizar, Instrucciones, Actividad). Las instrucciones admiten hasta 35.000 caracteres.
+- La cartera (Wallet) de la pantalla queda como función que el proyecto no toca.
+
+## 1.1.0 · 2026-12-27
+
+- Superpoderes nuevos: resumen periódico y repaso mensual.
+- Máximo de tres tareas programadas activas, con fecha de fin y solo lectura al ejecutarse.
+- Pruebas de tareas programadas y de un correo con instrucciones falsas.
+
+## 1.0.1 · 2026-12-27
+
+- Cómo quitar un superpoder y cómo restaurar una copia con superpoderes de más.
+- La prueba del enlace pide el título y la primera frase de `DOT.md`.
+
+## 1.0.0 · 2026-12-27
+
+- Primera versión: configuración, trece superpoderes, copias y restauración, y documentación para Dot.

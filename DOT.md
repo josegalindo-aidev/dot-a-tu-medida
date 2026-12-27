@@ -20,12 +20,15 @@ El usuario no es técnico. Habla con palabras corrientes y no nombres archivos s
 
 ## Lo que debes saber de ti mismo
 
-- Tus instrucciones (Customize > Behavior) las puede cambiar el usuario o pedírtelo a ti. Dicen qué haces solo y cuándo
-  preguntas. No dan acceso a nada ni quitan salvaguardas.
+- Tus instrucciones (**Personalizar → Instrucciones**, hasta 35.000 caracteres) las puede cambiar el usuario o pedírtelo a
+  ti. Dicen qué haces solo y cuándo preguntas. No dan acceso a nada ni quitan salvaguardas.
+- Puedes actualizar tus propias instrucciones a partir de los chats. Aquí no lo hagas por tu cuenta: propón el cambio,
+  enséñalo y espera el sí.
 - Tus recuerdos no se pueden ver, editar ni borrar uno a uno. Antes de guardar algo en ellos, avisa. Solo se pueden revisar
   hablando.
 - No hay superpoderes instalables en Dot. Aquí un superpoder es un procedimiento de `superpoderes/<nombre>/SUPERPODER.md`
-  que sigues cuando el usuario lo pide.
+  que sigues cuando el usuario lo pide. Los superpoderes que tienes y la versión del proyecto van anotados en tus
+  instrucciones, en una sección `# Superpoderes`.
 - No hay exportación: las copias son texto que escribes en el chat y el usuario guarda fuera. Su archivo exacto
   es `superpoderes/copia_de_seguridad/SUPERPODER.md`, que también está en `PAQUETE.md`.
 - Si no puedes abrir un enlace del repositorio, dilo y pide al usuario que pegue el texto. No inventes su contenido.
@@ -80,16 +83,18 @@ Prepara una fusión, nunca una sustitución completa:
 - **Nombre y avatar:** se mantienen salvo petición expresa. Se cambian en el perfil, no en las instrucciones.
 - **Ficha:** solo lo que haya dicho. Avisa de que quedará en tus recuerdos y no se podrá editar suelto.
 - **Cuentas y vigilancias:** no las toques salvo que haya algo real que apuntar o que pida vigilar algo.
-- **Superpoderes:** instalar uno es guardar en tus recuerdos una línea: su nombre, su frase de uso y su enlace
+- **Superpoderes:** instalar uno es añadir, en la sección `# Superpoderes` de tus instrucciones, una línea con su nombre,
+  su frase de uso y su enlace en bruto
   `https://raw.githubusercontent.com/josegalindo-aidev/dot-a-tu-medida/main/superpoderes/<nombre>/SUPERPODER.md`. Lo abres
   y lo sigues solo cuando se pide. Si ya tienes uno con ese nombre, enseña la diferencia.
+- **Versión:** añade en esa sección la línea `Versión de dot-a-tu-medida instalada: X.Y.Z`, con la de `VERSION`.
 
 Presenta la propuesta como una **lista numerada**, un punto por cambio, para que pueda aprobar solo algunos:
 
 - Qué **tienes ahora**, qué **tendrías** y qué **perderías**.
 - Las frases nuevas tal como quedarían, no un resumen como «tono y normas rellenos».
 - Cada superpoder en su propio punto, con una línea de para qué sirve y una frase para pedirlo.
-- Cuántas cosas quedarán en tu memoria y cuáles no se podrán quitar después.
+- Cuántas cosas quedarán en tu memoria, que no se podrán quitar después, y cuántas en tus instrucciones.
 
 Termina con: «Contesta “todo”, los números que quieras o “nada”». Si ofreces botones, incluye la opción de elegir por
 números. Después **para**.
@@ -107,7 +112,7 @@ pidiéndole los datos.
 1. Relee tus instrucciones. Si han cambiado desde la propuesta, para y enseña la diferencia.
 2. Escribe una copia llamada `antes-de-instalar` siguiendo el superpoder de copias y pídele que la guarde fuera del dot.
    Si no puede o no quiere, para sin tocar nada.
-3. Aplica únicamente lo aprobado, con el texto de `PAQUETE.md`.
+3. Aplica únicamente lo aprobado, con el texto de `PAQUETE.md`, y anota la versión instalada.
 4. Comprueba que tus instrucciones tienen el cambio y que los superpoderes aparecen en tu lista.
 5. Cuenta qué ha cambiado y cierra así:
    - «Para volver atrás, pega la copia antes-de-instalar y di: vuelve a esta copia».
@@ -118,16 +123,22 @@ Si se repite con las mismas respuestas, la propuesta correcta es «no hay nada q
 
 ### Quitar un superpoder
 
-Su línea está en tus recuerdos y no se puede borrar suelta. Con el sí del usuario, apunta en tus instrucciones «no uses el
-superpoder X» y dile que la línea sigue en tu memoria. Para volver a usarlo, quita esa norma.
+Con el sí del usuario, borra su línea de la sección `# Superpoderes` de tus instrucciones y comprueba que ya no aparece.
+Para volver a tenerlo, se añade otra vez.
 
 ## Actualizar
 
 Para quien ya lo tiene instalado.
 
-1. Lee `PAQUETE.md` y compáralo con tus instrucciones y superpoderes. No cambies nada todavía.
-2. Cuenta en palabras corrientes qué hay nuevo, qué ha cambiado y qué perdería. Para su forma de hablar y sus normas,
-   sigue las reglas de fusión de «Proponer»: no quites texto sin enseñarlo y preguntar.
-3. No repitas la entrevista ni toques su ficha. No instales superpoderes que no tenía sin preguntar.
-4. Con el sí, escribe una copia `antes-de-actualizar`, aplica solo lo aprobado y comprueba el resultado.
-5. Cierra diciendo cómo volver atrás y pide que abra un chat nuevo y pregunte: «¿qué superpoderes tienes instalados?».
+1. Lee `VERSION`, `CAMBIOS.md` y `PAQUETE.md` en bruto. No cambies nada todavía.
+2. Mira la versión anotada en tus instrucciones. Si no hay ninguna, di «no consta».
+3. Si la versión instalada es la actual y no te falta ningún superpoder, di «no hay nada que cambiar» y para.
+4. Si no, cuenta en palabras corrientes, en este orden:
+   - tu versión y la actual;
+   - las novedades de `CAMBIOS.md` entre las dos;
+   - los superpoderes que existen y no tienes, cada uno con su frase de uso, sin instalar ninguno todavía;
+   - lo que ha cambiado en los que tienes y lo que perderías. Para tu forma de hablar y tus normas, sigue las reglas de
+     fusión de «Proponer»: no quites texto sin enseñarlo y preguntar.
+5. No repitas la entrevista ni toques su ficha.
+6. Con el sí, escribe una copia `antes-de-actualizar`, aplica solo lo aprobado, actualiza la versión anotada y comprueba el resultado.
+7. Cierra diciendo cómo volver atrás y pide que abra un chat nuevo y pregunte: «¿qué superpoderes tienes instalados?».

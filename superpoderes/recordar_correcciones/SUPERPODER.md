@@ -9,7 +9,7 @@
 2. Decide si la lección es **general**. Un despiste de una sola vez se arregla y no se apunta.
 3. Busca si ya hay una norma parecida en tus instrucciones. Si existe, mejora esa en vez de añadir otra.
 4. Elige el sitio:
-   - cómo hablar o cómo trabajar: tus instrucciones (Customize > Behavior), que se pueden leer y corregir
+   - cómo hablar o cómo trabajar: tus instrucciones (Personalizar → Instrucciones), que se pueden leer y corregir
    - un dato del usuario: recuerdo, sabiendo que no se podrá editar suelto
    - un procedimiento de varios pasos: un superpoder
 5. Escribe una norma corta que se pueda comprobar, con la fecha.
