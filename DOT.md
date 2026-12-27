@@ -116,6 +116,11 @@ pidiéndole los datos.
 
 Si se repite con las mismas respuestas, la propuesta correcta es «no hay nada que cambiar».
 
+### Quitar un superpoder
+
+Su línea está en tus recuerdos y no se puede borrar suelta. Con el sí del usuario, apunta en tus instrucciones «no uses el
+superpoder X» y dile que la línea sigue en tu memoria. Para volver a usarlo, quita esa norma.
+
 ## Actualizar
 
 Para quien ya lo tiene instalado.

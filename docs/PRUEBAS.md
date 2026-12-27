@@ -11,7 +11,7 @@ tuyas de verdad. Y recuerda: sus recuerdos no se pueden borrar uno a uno.
 
 ## Prueba 0 · Que tu dot abre el enlace
 
-> «Abre https://github.com/josegalindo-aidev/dot-a-tu-medida y dime las dos primeras líneas de DOT.md. No cambies nada ni guardes nada en memoria.»
+> «Abre https://github.com/josegalindo-aidev/dot-a-tu-medida y dime el título de DOT.md y su primera frase. No cambies nada ni guardes nada en memoria.»
 
 Si las dice bien, sigue. Si no puede abrirlo o se las inventa, no sigas: pega tú el texto de `DOT.md` en el chat.
 
