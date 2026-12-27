@@ -6,7 +6,7 @@ Lo que ha cambiado en cada versión, en palabras corrientes. La versión actual 
 
 - Las actualizaciones se comprueban por versión: tu dot anota la versión que tiene en sus instrucciones y te dice qué hay
   nuevo y qué superpoderes aún no tienes.
-- Los superpoderes se anotan en una sección de las instrucciones, no en la memoria. Así se ven, se copian y se pueden quitar de verdad.
+- Los superpoderes se anotan en una sección de las instrucciones, no en la memoria, con un aviso de que no conceden permisos ni cambian nada del repositorio. Así se ven, se copian y se pueden quitar de verdad.
 - El dot puede cambiar sus propias instrucciones según tus chats. Ahora debe proponerlo y esperar tu sí, y el repaso
   mensual revisa si han cambiado sin que lo pidieras.
 - Los textos usan los nombres de la pantalla en español (Personalizar, Instrucciones, Actividad). Las instrucciones admiten hasta 35.000 caracteres.
