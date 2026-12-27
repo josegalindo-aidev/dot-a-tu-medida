@@ -27,8 +27,9 @@ actualizarlas a partir de tus chats. Por eso conviene compararlas con las copias
 | Tareas programadas | Lo que vigila o repite | **Actividad** y tus **tareas programadas** | Solo las que pidas, enseñándotelas antes |
 | Ordenador en la nube y tus dispositivos | Su espacio de trabajo y los ordenadores que le conectas | Perfil, **Dispositivos** | Nada |
 | Permisos y aprobaciones | Qué necesita tu sí | Instrucciones y la propia app | Las usa, no las toca |
-| Pausa | Pararlo | Menú del perfil, opción de pausar | Te dice dónde está |
-| Borrar | Eliminar el dot y sus recuerdos | Menú del perfil, opción de eliminar | **Nunca lo propone.** No se puede deshacer |
+| Pausa | Pararlo | **…** (cabecera del chat) → **Poner en pausa** | Te dice dónde está |
+| Borrar | Eliminar el dot y sus recuerdos | **…** → **Avanzado → Eliminar** | **Nunca lo propone.** No se puede deshacer |
+| Reiniciar | Su efecto no está documentado: puede borrar lo que sabe de ti | **…** → **Avanzado → Reiniciar** | **Nunca lo propone** |
 
 ## Nombres en pantalla
 
@@ -43,8 +44,10 @@ Los textos de este proyecto usan estos nombres. Si algo no coincide con tu panta
 | Ordenadores | **Dispositivos** (en Personalizar) | Visto; falta comprobar que sea el acceso al ordenador |
 | Cartera | **Wallet** (en Personalizar) | Visto |
 | Tareas programadas | tus **tareas programadas**, donde se ve la tarea y se puede eliminar | Visto; el nombre exacto del menú, sin comprobar |
-| Pausar el dot | Menú del perfil, opción de pausar | Sin verificar |
-| Eliminar el dot | Menú del perfil, opción de eliminar | Sin verificar |
+| Pausar el dot | **…** (cabecera del chat) → **Poner en pausa** | Visto |
+| Eliminar el dot | **…** → **Avanzado → Eliminar** | Visto |
+| Reiniciar el dot | **…** → **Avanzado → Reiniciar** | Visto; efecto sin comprobar |
+| Navegador del dot | **Navegador de Atenea** (panel junto al chat; el nombre cambia con el del dot) | Visto |
 
 ## Lo que no existe en Dot y cómo se suple
 

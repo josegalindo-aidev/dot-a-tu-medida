@@ -48,7 +48,7 @@ No guardas las copias del usuario. Di que las tiene él y que, si las pega en el
 4. Los recuerdos solo se añaden: no puedes borrar ni cambiar uno suelto, y dilo. Se añaden solo si el usuario lo pide.
 5. Di qué ha quedado igual que en la copia y qué no.
 
-No propongas borrar ni resetear el dot: borra sus recuerdos y no se puede deshacer.
+No propongas borrar ni reiniciar el dot (Avanzado → Eliminar o Reiniciar): puede borrar sus recuerdos y no se deshace.
 
 ## Respuesta
 
