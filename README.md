@@ -69,6 +69,7 @@ Dot no instala superpoderes como tal: tu dot guarda cuáles tienes y los lee de 
 | Comparar compras | «¿Cuál me conviene comprar?» |
 | Resumen periódico | «Prepárame un resumen automático cada lunes» |
 | Repaso mensual | «Haz el repaso del mes» |
+| Configurar | «Configúrame» |
 | Actualizar | «Actualízame» |
 | Ordenar la memoria | «Haz limpieza de memoria» |
 | Recordar mis correcciones | «Apunta esto para que no vuelva a pasar» |
@@ -122,7 +123,7 @@ antes escribe una copia.
 
 | Pasa esto | Prueba esto |
 |---|---|
-| Tu dot dice que no puede abrir el enlace o que no existe | Mira que ponga `dot-a-tu-medida`, abre un chat nuevo y repite. Si no puede abrirlo, copia el texto de `DOT.md` y pégalo tú en el chat |
+| Tu dot dice que no puede abrir el enlace o que no existe | Mira que ponga `dot-a-tu-medida`, repite en otra conversación o pídele que ignore lo que recuerde. Si no puede abrirlo, copia el texto de `DOT.md` y pégalo tú en el chat |
 | No te enseña el menú | Escribe: «Lee DOT.md y enséñame las opciones del menú» |
 | Te dice que no hay novedades y sabes que sí | Pega el mensaje de «Ponerte al día». Si sigue sin decir la versión, pídele «Ignora lo que recuerdes y vuelve a leer» |
 | Cambió algo que no querías | Pega la copia `antes-de-instalar` y di «Vuelve a esta copia» |

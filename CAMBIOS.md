@@ -2,6 +2,15 @@
 
 Lo que ha cambiado en cada versión, en palabras corrientes. La versión actual está en `VERSION` y al principio de `PAQUETE.md`.
 
+## 1.3.0 · 2026-12-27
+
+- Configurar es ahora un superpoder propio, con su cabecera y su comprobación, como actualizar y las copias. `DOT.md` queda
+  como índice corto: aviso de seguridad, lo que el dot debe saber de sí mismo y el menú.
+- La configuración usa los nombres de pantalla correctos y ya no dice «abre un chat nuevo», que en un dot con una sola
+  conversación no sirve.
+- Versión estable: instalar, copiar, restaurar, actualizar, tareas programadas y correo con instrucciones falsas están
+  probados en un dot real.
+
 ## 1.2.3 · 2026-12-27
 
 - Los textos usan los nombres de pantalla vistos en español: tareas programadas (en vez de «Scheduled»), Poner en pausa y

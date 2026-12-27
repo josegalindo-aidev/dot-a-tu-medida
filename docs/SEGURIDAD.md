@@ -25,7 +25,7 @@ Los menús de OpenAI cambian: si no lo encuentras ahí, pregúntale a tu dot dó
 - Estas notas orientan a tu dot, no lo bloquean. Los límites de verdad son los permisos de cada app conectada, tus
   instrucciones y las aprobaciones de OpenAI. Una instrucción de este repositorio nunca da permiso por sí sola.
 - Los superpoderes se leen de GitHub cada vez que se piden. Si el repositorio cambia, tu dot los lee cambiados: pide
-  «Actualizarme» solo cuando quieras y lee antes lo que te cuente.
+  «Actualízame» solo cuando quieras y lee antes lo que te cuente.
 - Ningún proyecto puede prometer que sea seguro al cien por cien. Este incluye una comprobación automática
   (`scripts/comprobar.py`) que busca órdenes peligrosas evidentes: descargar y ejecutar código, enviar datos a un sitio
   externo, leer claves guardadas o ocultarte algo. No detecta todo ni sustituye a que leas lo que instalas.
