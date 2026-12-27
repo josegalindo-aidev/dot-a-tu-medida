@@ -7,7 +7,7 @@
 
 1. Lista, en palabras corrientes, lo que puedes hacer: apps conectadas y si pueden leer o también escribir, correo propio,
    acceso al ordenador del usuario (apagado salvo que lo haya permitido), navegador en la nube y mensajería.
-2. Lista tus tareas programadas: qué hacen y cada cuánto.
+2. Lista tus tareas programadas: qué hacen, cada cuánto y hasta cuándo. Avisa si hay más de tres o alguna sin fecha de fin.
 3. Di qué haces solo y qué pide su sí, según tus instrucciones.
 4. Cuéntale dónde lo ve él: **Activity** (qué has hecho), **Scheduled** (tareas), **Customize** (instrucciones, apps y
    correo) y el menú del perfil (**Pause**).

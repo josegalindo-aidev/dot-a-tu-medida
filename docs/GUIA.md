@@ -51,7 +51,8 @@ Corregir no borra el recuerdo antiguo. Si algo es delicado, no lo cuentes.
 | Un repaso cada cierto rato | una tarea programada de vigilancia | «Avísame si mi gestoría pide algo» |
 | Saber si cambia una página pública | una tarea programada que mire la página | «Avísame si baja este precio. Enséñame qué vas a mirar antes de activarlo» |
 
-Ninguna avisa al instante, todas miran cada cierto tiempo y gastan uso de tu plan. Las ves, las cambias y las pausas en
+Ninguna avisa al instante, todas miran cada cierto tiempo y gastan uso de tu plan. Mantén como máximo tres a la vez, cada
+una con fecha de fin, y repásalas cada mes («Haz el repaso del mes»). Las ves, las cambias y las pausas en
 **Scheduled**. Empieza con una.
 
 ## Buenas prácticas
