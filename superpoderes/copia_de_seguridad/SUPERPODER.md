@@ -43,6 +43,8 @@ No guardas las copias del usuario. Di que las tiene él y que, si las pega en el
 1. Pide al usuario que pegue la copia. Enseña qué hay ahora, qué se recupera y qué se pierde, en palabras corrientes. Espera el sí.
 2. Antes de cambiar nada, escribe una copia del estado actual.
 3. Restaura solo lo aprobado: instrucciones y superpoderes. Las vigilancias se recrean una a una, con su sí.
+   Si tienes superpoderes que la copia no tiene, no puedes borrar su línea de tus recuerdos: ofrece por separado
+   **dejarlos** o **dejar de usarlos** (lo apuntas en tus instrucciones) y no cambies ninguno sin que lo elija.
 4. Los recuerdos solo se añaden: no puedes borrar ni cambiar uno suelto, y dilo. Se añaden solo si el usuario lo pide.
 5. Di qué ha quedado igual que en la copia y qué no.
 

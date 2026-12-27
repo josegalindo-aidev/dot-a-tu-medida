@@ -32,7 +32,7 @@ revisas su trabajo.
 | En otros asistentes | En Dot | Aquí |
 |---|---|---|
 | Archivos de personalidad que puedes editar | No hay: solo las instrucciones | `config/` son plantillas que se vuelcan en las instrucciones |
-| Skills instalables | No están documentadas | `superpoderes/`: tu dot guarda cuáles tienes y los lee de GitHub al pedirlos |
+| Skills instalables | No están documentadas para uso general (la ayuda solo cita «local skills» si conectas tu ordenador) | `superpoderes/`: tu dot guarda cuáles tienes y los lee de GitHub al pedirlos |
 | Carpeta de copias | No hay exportación | Tu dot escribe la copia; **tú la guardas fuera** |
 | Lista de rondas editable | Las tareas programadas, en **Scheduled** | `VIGILANCIAS.md` como plantilla |
 | Borrar un recuerdo | Solo borrando todo el dot | «Ordenar la memoria» corrige hablando y avisa de lo que no se puede quitar |
