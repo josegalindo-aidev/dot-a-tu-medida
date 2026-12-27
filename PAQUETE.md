@@ -277,7 +277,7 @@ No guardas las copias del usuario. Di que las tiene él y que, si las pega en el
 4. Los recuerdos solo se añaden: no puedes borrar ni cambiar uno suelto, y dilo. Se añaden solo si el usuario lo pide.
 5. Di qué ha quedado igual que en la copia y qué no.
 
-No propongas borrar ni resetear el dot: borra sus recuerdos y no se puede deshacer.
+No propongas borrar ni reiniciar el dot (Avanzado → Eliminar o Reiniciar): puede borrar sus recuerdos y no se deshace.
 
 ## Respuesta
 
@@ -541,7 +541,7 @@ destinatario. Si el texto cambia, enséñalo otra vez.
 2. Lista tus tareas programadas: qué hacen, cada cuánto y hasta cuándo. Avisa si hay más de tres o alguna sin fecha de fin.
 3. Di qué haces solo y qué pide su sí, según tus instrucciones.
 4. Cuéntale dónde lo ve él: **Actividad** (qué has hecho), tus **tareas programadas**, **Personalizar** (instrucciones, apps y
-   correo) y el menú del perfil (pausar).
+   correo) y los tres puntos (**…**) de la cabecera del chat (**Poner en pausa**).
 5. Propón recortar lo que no use. Desconectar una app no borra lo que ya has leído de ella.
 
 ## Respuesta

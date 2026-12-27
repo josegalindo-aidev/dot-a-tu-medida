@@ -4,9 +4,10 @@ Lo que ha cambiado en cada versión, en palabras corrientes. La versión actual 
 
 ## 1.2.3 · 2026-12-27
 
-- Los textos usan los nombres de pantalla vistos en español (tareas programadas, en vez de «Scheduled») y dejan de citar
-  etiquetas en inglés sin verificar para pausar y eliminar el dot.
+- Los textos usan los nombres de pantalla vistos en español: tareas programadas (en vez de «Scheduled»), Poner en pausa y
+  Avanzado → Eliminar, en lugar de etiquetas en inglés.
 - Nueva tabla de nombres en pantalla en `docs/COMO_FUNCIONA.md`, con lo verificado y lo que no.
+- Se recoge la opción Avanzado → Reiniciar, de efecto no documentado: el proyecto no la propone.
 
 ## 1.2.2 · 2026-12-27
 

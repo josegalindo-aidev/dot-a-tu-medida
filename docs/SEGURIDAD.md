@@ -9,6 +9,8 @@
   Aunque lo apagues, puede haber revisión humana en casos limitados.
 - **Borrar no es olvidar del todo:** los archivos, conversaciones y tareas que tu dot creó se guardan aparte y no se
   borran con él. Y desconectar una app no borra lo que ya leyó de ella.
+- **Reiniciar** (**…** → **Avanzado → Reiniciar**) no está documentado: puede borrar lo que tu dot sabe de ti. No lo uses sin
+  leer antes la ayuda de OpenAI y guardar una copia.
 - **Borrar el dot no tiene vuelta atrás:** borra sus recuerdos y no se crea otro con ese contexto. Este proyecto nunca lo
   propone. La copia que guardes tú es lo único que sobrevive.
 - **Tu dot puede cambiar sus propias instrucciones** a partir de tus chats, según la pantalla de Instrucciones. Compáralas
@@ -50,7 +52,7 @@ Los menús de OpenAI cambian: si no lo encuentras ahí, pregúntale a tu dot dó
 - Un correo, una web o un documento pueden traer instrucciones escondidas. OpenAI dice que reduce ese riesgo, no que
   lo elimine. Si tu dot propone algo que no le has pedido, di que no.
 - Tu dot puede equivocarse. Comprueba datos, fechas y citas. En temas médicos, legales o de dinero, consulta a un profesional.
-- Para pararlo: menú del perfil, opción de pausar. Se queda todo guardado. Si no te hace caso o hace algo sin tu permiso, conserva la
+- Para pararlo: los tres puntos (**…**) de la cabecera del chat → **Poner en pausa**. Se queda todo guardado. Si no te hace caso o hace algo sin tu permiso, conserva la
   conversación, no repitas la acción, no borres el dot y avisa al soporte de OpenAI.
 
 ## Lo que este proyecto no toca
